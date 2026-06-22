@@ -1,0 +1,13 @@
+import pyautogui as pa
+import time
+
+pa.PAUSE = 1
+
+pa.press('win')
+pa.write("chrome")
+pa.press('enter')
+pa.hotkey('ctrl', 'l')
+pa.write("github.com/login")
+pa.press('enter')
+pa.write("souzaedwardeas@gmail.com")
+pa.press('enter')
